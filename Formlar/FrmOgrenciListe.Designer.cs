@@ -35,7 +35,7 @@
             dgvListe.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvListe.Location = new Point(184, 43);
             dgvListe.Name = "dgvListe";
-            dgvListe.Size = new Size(443, 196);
+            dgvListe.Size = new Size(439, 196);
             dgvListe.TabIndex = 0;
             // 
             // txtAraAd

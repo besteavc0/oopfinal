@@ -39,7 +39,7 @@
             // 
             // txtAd
             // 
-            txtAd.Location = new Point(299, 295);
+            txtAd.Location = new Point(304, 296);
             txtAd.MaxLength = 30;
             txtAd.Name = "txtAd";
             txtAd.Size = new Size(100, 23);
@@ -47,7 +47,7 @@
             // 
             // txtSoyad
             // 
-            txtSoyad.Location = new Point(405, 295);
+            txtSoyad.Location = new Point(410, 296);
             txtSoyad.MaxLength = 30;
             txtSoyad.Name = "txtSoyad";
             txtSoyad.Size = new Size(100, 23);
@@ -55,7 +55,7 @@
             // 
             // txtNumara
             // 
-            txtNumara.Location = new Point(511, 295);
+            txtNumara.Location = new Point(516, 296);
             txtNumara.MaxLength = 20;
             txtNumara.Name = "txtNumara";
             txtNumara.Size = new Size(100, 23);
@@ -64,14 +64,14 @@
             // cmbSinif
             // 
             cmbSinif.FormattingEnabled = true;
-            cmbSinif.Location = new Point(172, 295);
+            cmbSinif.Location = new Point(177, 296);
             cmbSinif.Name = "cmbSinif";
             cmbSinif.Size = new Size(121, 23);
             cmbSinif.TabIndex = 3;
             // 
             // btnEkle
             // 
-            btnEkle.Location = new Point(286, 369);
+            btnEkle.Location = new Point(291, 370);
             btnEkle.Name = "btnEkle";
             btnEkle.Size = new Size(75, 23);
             btnEkle.TabIndex = 4;
@@ -81,7 +81,7 @@
             // 
             // btnGuncelle
             // 
-            btnGuncelle.Location = new Point(367, 369);
+            btnGuncelle.Location = new Point(372, 370);
             btnGuncelle.Name = "btnGuncelle";
             btnGuncelle.Size = new Size(75, 23);
             btnGuncelle.TabIndex = 5;
@@ -91,7 +91,7 @@
             // 
             // btnSil
             // 
-            btnSil.Location = new Point(448, 369);
+            btnSil.Location = new Point(453, 370);
             btnSil.Name = "btnSil";
             btnSil.Size = new Size(75, 23);
             btnSil.TabIndex = 6;
@@ -102,16 +102,16 @@
             // dgvOgrenciler
             // 
             dgvOgrenciler.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvOgrenciler.Location = new Point(169, 60);
+            dgvOgrenciler.Location = new Point(176, 59);
             dgvOgrenciler.Name = "dgvOgrenciler";
-            dgvOgrenciler.Size = new Size(451, 190);
+            dgvOgrenciler.Size = new Size(442, 190);
             dgvOgrenciler.TabIndex = 7;
             dgvOgrenciler.CellClick += dgvOgrenciler_CellClick;
             // 
             // lblAd
             // 
             lblAd.AutoSize = true;
-            lblAd.Location = new Point(299, 277);
+            lblAd.Location = new Point(304, 278);
             lblAd.Name = "lblAd";
             lblAd.Size = new Size(22, 15);
             lblAd.TabIndex = 8;
@@ -120,7 +120,7 @@
             // lblSoyad
             // 
             lblSoyad.AutoSize = true;
-            lblSoyad.Location = new Point(405, 277);
+            lblSoyad.Location = new Point(410, 278);
             lblSoyad.Name = "lblSoyad";
             lblSoyad.Size = new Size(39, 15);
             lblSoyad.TabIndex = 8;
@@ -129,7 +129,7 @@
             // lblNumara
             // 
             lblNumara.AutoSize = true;
-            lblNumara.Location = new Point(511, 277);
+            lblNumara.Location = new Point(516, 278);
             lblNumara.Name = "lblNumara";
             lblNumara.Size = new Size(50, 15);
             lblNumara.TabIndex = 8;
@@ -138,7 +138,7 @@
             // lblSinif
             // 
             lblSinif.AutoSize = true;
-            lblSinif.Location = new Point(172, 277);
+            lblSinif.Location = new Point(177, 278);
             lblSinif.Name = "lblSinif";
             lblSinif.Size = new Size(30, 15);
             lblSinif.TabIndex = 8;

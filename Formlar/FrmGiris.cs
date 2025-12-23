@@ -30,10 +30,7 @@ namespace FinalOdev.Formlar
 
             using (var db = new OkulDbContext())
             {
-                bool varMi = db.Kullanicilar.Any(x => x.KullaniciAdi == kullaniciAdi && x.Sifre == sifre); // LINQ kullanımı. x, LINQ’in verdiği geçici bir değişkendir.
-                                                                                                           // x, Kullanicilar tablosunda olan her bir kullanıcıyı temsil eder.
-                                                                                                           // x burada Kullanici veri tipindedir.
-                                                                                                           // Any(): True / False döner. Koşula uyan kayıt bulduğu an durur.
+                bool varMi = db.Kullanicilar.Any(x => x.KullaniciAdi == kullaniciAdi && x.Sifre == sifre); 
 
                 if (varMi)
                 {

@@ -57,6 +57,7 @@ namespace FinalOdev.Formlar
             using (var db = new OkulDbContext())
             {
                 var sinif = db.Siniflar.First(x => x.SinifId == _seciliSinifId);
+
                 sinif.SinifAdi = ad;
                 db.SaveChanges();
             }
@@ -89,6 +90,11 @@ namespace FinalOdev.Formlar
                     .OrderBy(x => x.SinifAdi)
                     .Select(x => new { x.SinifId, x.SinifAdi })
                     .ToList();
+            }
+
+            if (dgvSiniflar.Columns["SinifId"] != null)
+            {
+                dgvSiniflar.Columns["SinifId"].Visible = false;
             }
 
             _seciliSinifId = 0;

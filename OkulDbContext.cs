@@ -10,25 +10,21 @@ using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace FinalOdev
 {
-    internal class OkulDbContext : DbContext // EFCore’un veritabanı ile konuştuğu base class'tır. Veri tabanı ile alakalı bütün işlemler burada yapılır. CRUD işlemlerini yönetir.
+    internal class OkulDbContext : DbContext
     {
-        public DbSet<Ogrenci> Ogrenciler { get; set; } // Veri tabanındaki Ogrenciler tablosunu temsil eder.
-        public DbSet<Sinif> Siniflar { get; set; } // Veri tabanındaki Siniflar tablosunu temsil eder.
-        public DbSet<Kullanici> Kullanicilar { get; set; } // Veri tabanındaki Kullanicilar tablosunu temsil eder.
+        public DbSet<Ogrenci> Ogrenciler { get; set; } 
+        public DbSet<Sinif> Siniflar { get; set; } 
+        public DbSet<Kullanici> Kullanicilar { get; set; } 
 
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
             optionsBuilder.UseSqlServer(@"Data Source = localhost; Database = OkulDb; Integrated Security = True; TrustServerCertificate = True; Integrated Security = True");
         }
 
-        protected override void OnModelCreating(ModelBuilder modelBuilder) // İsteğe göre tablo, sütun ve ilişki ayarları yapılmasını sağlar.
-                                                                           // EFCore'un bu ayarlara müdahale etmesini engeller.
-                                                                           // C# class'larından SQL tabloları oluşturulurken ve sorgular SQL' çevrilirken çağrılır.
-                                                                           // (Class = Tablo, Property = Sütun, Object = Satır)
-                                                                           // ModelBuilder Nesnesi: EF Core’un tablo üretme makinesi
+        protected override void OnModelCreating(ModelBuilder modelBuilder) 
+
         {
-            modelBuilder.Entity<Sinif>(e => // Entity<x> -> x class'ından üretilecek tablo tanımlaması yapar.
-                                            // Tabloya özel bütün ayarlar e parametresi üzerinden yapılandırılır.EntityTypeBuilder<x> tipindedir.
+            modelBuilder.Entity<Sinif>(e =>
             {
                 e.ToTable("Siniflar");
                 e.HasKey(x => x.SinifId);
@@ -57,7 +53,7 @@ namespace FinalOdev
                 e.Property(x => x.KullaniciAdi).IsRequired().HasMaxLength(20);
                 e.Property(x => x.Sifre).IsRequired().HasMaxLength(20);
 
-                e.HasData(new Kullanici // Veri tabanı oluşturulurken bu kullanıcı otomatik olarak eklenir. (Başlangıç verisi)
+                e.HasData(new Kullanici
                 {
                     KullaniciId = 1,
                     KullaniciAdi = "admin",

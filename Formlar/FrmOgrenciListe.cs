@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Microsoft.EntityFrameworkCore;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -34,25 +35,27 @@ namespace FinalOdev.Formlar
 
         private void Listele(string adFiltre = "")
         {
-            adFiltre = (adFiltre ?? "").Trim();
+            adFiltre = adFiltre.Trim();
 
             using (var db = new OkulDbContext())
             {
-                var query =
-                    from o in db.Ogrenciler
-                    join s in db.Siniflar on o.SinifId equals s.SinifId
-                    select new
+                var query = db.Ogrenciler
+                    .Include(o => o.Sinif) // JOIN kullanmadan.
+                    .AsQueryable();
+
+                if (adFiltre != "")
+                    query = query.Where(o => o.Ad.Contains(adFiltre));
+
+                dgvListe.DataSource = query
+                    .OrderBy(o => o.Ad)
+                    .Select(o => new
                     {
                         o.Ad,
                         o.Soyad,
                         o.Numara,
-                        SinifAdi = s.SinifAdi
-                    };
-
-                if (adFiltre != "")
-                    query = query.Where(x => x.Ad.Contains(adFiltre));
-
-                dgvListe.DataSource = query.OrderBy(x => x.Ad).ToList();
+                        SinifAdi = o.Sinif.SinifAdi
+                    })
+                    .ToList();
             }
         }
     }

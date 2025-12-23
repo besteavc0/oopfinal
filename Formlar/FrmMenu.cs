@@ -12,18 +12,15 @@ namespace FinalOdev.Formlar
 {
     public partial class FrmMenu : Form
     {
-        private readonly string _kullaniciAdi; // FrmGiriş'ten gelen kullanıcı adını tutar.
+        private readonly string _kullaniciAdi;
 
         public FrmMenu(string kullaniciAdi)
         {
             InitializeComponent();
             _kullaniciAdi = kullaniciAdi;
         }
-        private void MenuForm_Load(object sender, System.EventArgs e) // Form, ekranda görünmeden hemen önce çalışır.
-                                                                      // Form açılırken yapılacak işlemler burada tanımlanır. Yalnızca 1 kez tetiklenir.
-                                                                      // Verinin hazır olarak gelmesini sağlar.
-                                                                      // Label, ComboBox ve GridView konfigürasyonu için en doğru yerdir.
-                                                                      // Kontroller hazırken ama kullanıcıya gösterilmeden önce çalışır.
+        private void MenuForm_Load(object sender, System.EventArgs e) 
+
         {
             lblKullaniciAdi.Text = $"Hoş geldiniz\n-{_kullaniciAdi}-";
         }

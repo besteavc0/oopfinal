@@ -33,7 +33,7 @@
             // 
             // txtSinifAdi
             // 
-            txtSinifAdi.Location = new Point(216, 279);
+            txtSinifAdi.Location = new Point(220, 284);
             txtSinifAdi.MaxLength = 20;
             txtSinifAdi.Name = "txtSinifAdi";
             txtSinifAdi.Size = new Size(100, 23);
@@ -41,7 +41,7 @@
             // 
             // btnEkle
             // 
-            btnEkle.Location = new Point(337, 278);
+            btnEkle.Location = new Point(341, 283);
             btnEkle.Name = "btnEkle";
             btnEkle.Size = new Size(75, 23);
             btnEkle.TabIndex = 1;
@@ -51,7 +51,7 @@
             // 
             // btnGuncelle
             // 
-            btnGuncelle.Location = new Point(418, 278);
+            btnGuncelle.Location = new Point(422, 283);
             btnGuncelle.Name = "btnGuncelle";
             btnGuncelle.Size = new Size(75, 23);
             btnGuncelle.TabIndex = 2;
@@ -61,7 +61,7 @@
             // 
             // btnSil
             // 
-            btnSil.Location = new Point(499, 279);
+            btnSil.Location = new Point(503, 284);
             btnSil.Name = "btnSil";
             btnSil.Size = new Size(75, 23);
             btnSil.TabIndex = 3;
@@ -72,16 +72,16 @@
             // dgvSiniflar
             // 
             dgvSiniflar.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvSiniflar.Location = new Point(281, 90);
+            dgvSiniflar.Location = new Point(324, 85);
             dgvSiniflar.Name = "dgvSiniflar";
-            dgvSiniflar.Size = new Size(244, 143);
+            dgvSiniflar.Size = new Size(140, 143);
             dgvSiniflar.TabIndex = 4;
             dgvSiniflar.CellClick += dgvSiniflar_CellClick;
             // 
             // lblSinif
             // 
             lblSinif.AutoSize = true;
-            lblSinif.Location = new Point(216, 261);
+            lblSinif.Location = new Point(220, 266);
             lblSinif.Name = "lblSinif";
             lblSinif.Size = new Size(30, 15);
             lblSinif.TabIndex = 5;
